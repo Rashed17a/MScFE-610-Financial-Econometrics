@@ -1,12 +1,14 @@
 # MScFE 610 — Financial Econometrics
-### WorldQuant University | Master of Science in Financial Engineering
+
+**WorldQuant University | Master of Science in Financial Engineering**
+
 **Course:** 24/11 MScFE 610 Financial Econometrics | **Cohort:** November 2024
 
 ---
 
-## 📚 Course Overview
+## 📘 Course Overview
 
-This repository contains all Group Work Projects (GWPs) for the **MScFE 610: Financial Econometrics** course at WorldQuant University. The course covers econometric modelling techniques applied to financial data, including time-series analysis, regression modelling, volatility modelling, and statistical inference in financial contexts.
+This repository contains all Group Work Projects (GWPs) for the **MScFE 610: Financial Econometrics** course at WorldQuant University. The course covers the econometrics of financial time series: common modelling pitfalls, stationarity and memory, volatility, and multivariate models such as cointegration and vector error correction.
 
 ---
 
@@ -16,82 +18,79 @@ This repository contains all Group Work Projects (GWPs) for the **MScFE 610: Fin
 MScFE-610-Financial-Econometrics/
 │
 ├── Project_1/
-│   ├── FE_GWP1.ipynb                              # Technical code (Google Colab notebook)
-│   ├── MScFE610_Financial_Econometrics_GWP1_Report.pdf    # Written report
-│   └── MScFE_610_Financial_Econometrics Set A GWP1.pdf.pdf # Project guideline
+│   ├── FE_GWP1.ipynb
+│   ├── MScFE610_Financial_Econometrics_GWP1_Report.pdf
+│   ├── MScFE_610_Financial_Econometrics_GWP1_Assignment.pdf
+│   └── README.md
 │
 ├── Project_2/
-│   ├── FE_GWP2_Final.ipynb                        # Technical code (Google Colab notebook)
-│   ├── MScFE610_Financial_Econometrics_GWP2_Report.pdf    # Written report
-│   └── MScFE_610_Financial_Econometrics Set A GWP2.pdf # Project guideline
+│   ├── FE_GWP2.ipynb
+│   ├── MScFE610_Financial_Econometrics_GWP2_Report.pdf
+│   ├── MScFE_610_Financial_Econometrics_GWP2_Assignment.pdf
+│   └── README.md
 │
 ├── Project_3/
-│   ├── FE_GWP3.ipynb                              # Technical code (Google Colab notebook)
-│   ├── MScFE610_Financial_Econometrics_GWP3_Report.pdf    # Written report
-│   └── MScFE_610_Financial_Econometrics Set A GWP3.pdf # Project guideline
+│   ├── FE_GWP3.ipynb
+│   ├── MScFE610_Financial_Econometrics_GWP3_Report.pdf
+│   ├── MScFE_610_Financial_Econometrics_GWP3_Assignment.pdf
+│   └── README.md
 │
 └── README.md
 ```
 
 ---
 
-## 📁 Project Descriptions
+## 📂 Projects
 
-### 🔹 Project 1 — Econometric Foundations & Linear Regression
-Covers the foundations of financial econometrics including OLS regression, hypothesis testing, and model diagnostics applied to financial datasets.
+### [Project 1 — Best-Practices Handbook I: Modelling Pitfalls](./Project_1/)
 
-**Key Topics:** Ordinary Least Squares (OLS), t-tests, F-tests, R-squared, residual diagnostics, heteroskedasticity, and autocorrelation tests.
+**Topic:** A handbook of common time-series modelling problems, each with definition, description, demonstration, diagram, diagnosis, damage and directions.
 
----
-
-### 🔹 Project 2 — Time-Series Analysis & Forecasting
-Applies time-series econometric models to financial data including ARMA/ARIMA models, stationarity testing, and forecasting.
-
-**Key Topics:** Stationarity (ADF/KPSS tests), ARMA/ARIMA modelling, Box-Jenkins methodology, model selection (AIC/BIC), and out-of-sample forecasting.
+**Key Topics:**
+- Multicollinearity
+- Skewness
+- Sensitivity to outliers
+- Diagnosis tests and suggested remedies for each problem
 
 ---
 
-### 🔹 Project 3 — Volatility Modelling & Advanced Econometrics
-Implements volatility modelling techniques and advanced econometric methods used in financial risk analysis.
+### [Project 2 — Best-Practices Handbook II: Time-Series Challenges](./Project_2/)
 
-**Key Topics:** ARCH/GARCH models, conditional heteroskedasticity, volatility clustering, Value-at-Risk (VaR), and cointegration analysis.
+**Topic:** Extending the handbook to harder time-series problems.
 
----
-
-## 🛠️ Tools & Technologies
-
-| Tool | Purpose |
-|------|---------|
-| Python 3 | Core programming language |
-| Google Colab | Interactive notebook environment |
-| Pandas | Data manipulation and analysis |
-| NumPy | Numerical computing |
-| Statsmodels | Econometric modelling |
-| Matplotlib / Seaborn | Data visualization |
-| Scipy | Statistical testing |
-| Arch | ARCH/GARCH volatility models |
+**Key Topics:**
+- Autocorrelation
+- Heteroskedasticity
+- Non-stationarity
+- Diagnosis tests and suggested models for each challenge
 
 ---
 
-## 🔗 Live Notebooks (Google Colab)
+### [Project 3 — Non-Stationarity, Cointegration & Equilibrium](./Project_3/)
 
-| Project | Colab Link |
-|---------|-----------|
-| GWP 1 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1BtWFxDhxGkb7rNuMbJWKKkaX6vj7nA2p) |
-| GWP 2 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uqCG1A5XI5gpGJsEf2zzqj5WzWs8-1BP) |
-| GWP 3 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uf0IqTffd81WQ6wAmSEhHOoaB94rDbUy) |
+**Topic:** Modelling non-stationary series and their long-run equilibrium with real multi-asset data.
+
+**Key Topics:**
+- Datasets: crypto (BTC, ETH, SOL), energy (XOM, DJI, natural gas) and FX (EUR, USD, JPY)
+- Stationarity testing
+- Cointegration testing
+- Vector error correction model (VECM) calibration and interpretation
+
+---
+
+## 🛠️ Technologies Used
+
+- **Python** (NumPy, pandas, SciPy, Matplotlib, seaborn, scikit-learn)
+- **statsmodels / arch / pmdarima** — econometric and volatility models
+- **copulas** — dependence modelling
+- **yfinance** — market data
+- **Jupyter / Google Colab** — interactive notebooks
 
 ---
 
 ## 👤 Author
 
-**MD Rashedul Islam Rasel**
-- MSc Financial Engineering — WorldQuant University
-- - LinkedIn: [in/rashedul-islam-427813190](https://www.linkedin.com/in/rashedul-islam-427813190)
-  - - GitHub: [@Rashed17a](https://github.com/Rashed17a)
-   
-    - ---
+**MD RASHEDUL ISLAM RASEL** | WorldQuant University MScFE Student
 
-    ## 📄 License
-
-    This repository is for academic purposes. All rights reserved © 2024 MD Rashedul Islam Rasel.
+[![GitHub](https://img.shields.io/badge/GitHub-Rashed17a-181717?logo=github)](https://github.com/Rashed17a)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rashedul--islam--427813190-0077B5?logo=linkedin)](https://www.linkedin.com/in/rashedul-islam-427813190)
